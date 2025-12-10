@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talia - Apart-hotel u Nišu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="container">
+                <div class="logo">
+                    <h1>Talia</h1>
+                    <span class="stars">★★★★</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Početna</a></li>
+                    <li><a href="#about">O nama</a></li>
+                    <li><a href="#rooms">Sobe</a></li>
+                    <li><a href="#amenities">Sadržaji</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Dobrodošli u Apart-hotel Talia</h2>
+            <p class="hero-subtitle">Vaš dom daleko od kuće u srcu Niša</p>
+            <a href="#rooms" class="cta-button">Rezervišite sada</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">O nama</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Apart-hotel Talia - Vaš izbor za udobnost</h3>
+                    <p>Smešten u srcu Niša na Bulevaru Svetog cara Konstantina 179, Apart-hotel Talia nudi savršenu kombinaciju udobnosti, luksuza i pristupačnosti. Naš 4-zvezdični objekat pruža vrhunske smeštajne usluge sa modernim apartmanima i sobama.</p>
+                    <div class="rating-box">
+                        <div class="rating-score">9.4</div>
+                        <div class="rating-text">
+                            <strong>Odlična lokacija</strong>
+                            <p>Ocenjeno od 36 gostiju</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="img/talia-1.jpg" alt="Talia Apart-hotel">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galerija</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-index="0">
+                    <img src="img/talia-2.jpg" alt="Talia soba 1">
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <img src="img/talia-3.jpg" alt="Talia soba 2">
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <img src="img/talia-4.jpg" alt="Talia soba 3">
+                </div>
+                <div class="gallery-item" data-index="3">
+                    <img src="img/talia-5.jpg" alt="Talia soba 4">
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <img src="img/talia-6.jpg" alt="Talia soba 5">
+                </div>
+                <div class="gallery-item" data-index="5">
+                    <img src="img/talia-7.jpg" alt="Talia soba 6">
+                </div>
+                <div class="gallery-item" data-index="6">
+                    <img src="img/talia-8.jpg" alt="Talia soba 7">
+                </div>
+                <div class="gallery-item" data-index="7">
+                    <img src="img/talia-1.jpg" alt="Talia eksterijer">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox for Gallery -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <span class="prev-lightbox">&#10094;</span>
+        <span class="next-lightbox">&#10095;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms">
+        <div class="container">
+            <h2 class="section-title">Naše Sobe</h2>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <a href="rooms/standard-triple.html" style="text-decoration: none; color: inherit;">
+                        <img src="img/talia-2.jpg" alt="Standardna Trokrevetna Soba">
+                        <div class="room-info">
+                            <h3>Standardna Trokrevetna Soba</h3>
+                            <p>Prostrana soba sa krevetom za jednu osobu i krevetom na sprat, idealna za porodice ili grupe prijatelja.</p>
+                            <ul class="room-features">
+                                <li>3 osobe</li>
+                                <li>Besplatan WiFi</li>
+                                <li>Klima</li>
+                            </ul>
+                            <span class="view-details">Pogledajte detalje →</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="room-card">
+                    <a href="rooms/deluxe-king.html" style="text-decoration: none; color: inherit;">
+                        <img src="img/talia-3.jpg" alt="Deluxe Dvokrevetna Soba sa Bračnim Krevetom">
+                        <div class="room-info">
+                            <h3>Deluxe Dvokrevetna Soba sa Bračnim Krevetom</h3>
+                            <p>Luksuzna soba sa ekstra velikim bračnim krevetom, savršena za parove.</p>
+                            <ul class="room-features">
+                                <li>2 osobe</li>
+                                <li>King size krevet</li>
+                                <li>Privatno kupatilo</li>
+                            </ul>
+                            <span class="view-details">Pogledajte detalje →</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="room-card">
+                    <a href="rooms/deluxe-twin.html" style="text-decoration: none; color: inherit;">
+                        <img src="img/talia-4.jpg" alt="Deluxe Dvokrevetna Soba sa Zasebnim Krevetima">
+                        <div class="room-info">
+                            <h3>Deluxe Dvokrevetna Soba sa Zasebnim Krevetima</h3>
+                            <p>Elegantna soba sa dva kreveta za jednu osobu, idealna za prijatelje ili kolege.</p>
+                            <ul class="room-features">
+                                <li>2 osobe</li>
+                                <li>Dva kreveta</li>
+                                <li>Radni sto</li>
+                            </ul>
+                            <span class="view-details">Pogledajte detalje →</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="room-card">
+                    <a href="rooms/deluxe-quad.html" style="text-decoration: none; color: inherit;">
+                        <img src="img/talia-5.jpg" alt="Deluxe Četvorokrevetna Soba">
+                        <div class="room-info">
+                            <h3>Deluxe Četvorokrevetna Soba</h3>
+                            <p>Prostrana soba sa četiri kreveta, idealna za veće porodice ili grupe.</p>
+                            <ul class="room-features">
+                                <li>4 osobe</li>
+                                <li>Kuhinjski kutak</li>
+                                <li>Balkon</li>
+                            </ul>
+                            <span class="view-details">Pogledajte detalje →</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="amenities">
+        <div class="container">
+            <h2 class="section-title">Sadržaji</h2>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <div class="amenity-icon">🏢</div>
+                    <h3>Apartmani</h3>
+                    <p>Potpuno opremljeni apartmani</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">🚗</div>
+                    <h3>Besplatan Parking</h3>
+                    <p>Privatni parking u okviru objekta</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">🍳</div>
+                    <h3>Doručak</h3>
+                    <p>Uključen u cenu</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">🍽️</div>
+                    <h3>Restoran</h3>
+                    <p>Domaća kuhinja</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">📶</div>
+                    <h3>Besplatan WiFi</h3>
+                    <p>Brzi internet u celom objektu</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">🐕</div>
+                    <h3>Kućni Ljubimci</h3>
+                    <p>Dozvoljeni uz prethodnu najavu</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">✈️</div>
+                    <h3>Prevoz od/do Aerodroma</h3>
+                    <p>Po dogovoru</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Porodične Sobe</h3>
+                    <p>Prilagođene porodicama</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">🔥</div>
+                    <h3>Roštilj</h3>
+                    <p>Sadržaji za pravljenje roštilja</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">🚭</div>
+                    <h3>Sobe za Nepušače</h3>
+                    <p>Sve sobe bez pušenja</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Kontakt</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📍 Adresa</h3>
+                        <p>Булевар Светог цара Константина 179<br>18000 Niš, Srbija</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📞 Telefon</h3>
+                        <p>+381 18 520 890</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>✉️ Email</h3>
+                        <p>info@hotel-talia.rs</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>🕐 Prijavljivanje / Odjavljivanje</h3>
+                        <p>Prijavljivanje: 14:00<br>Odjavljivanje: 11:00</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2908.0!2d21.992569328207!3d43.300944162098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDPCsDE4JzAzLjQiTiAyMcKwNTknMzMuMiJF!5e0!3m2!1sen!2srs!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Apart-hotel Talia, Niš. Sva prava zadržana.</p>
+            <div class="footer-links">
+                <a href="#">Politika privatnosti</a>
+                <a href="#">Uslovi korišćenja</a>
+                <a href="#">FAQ</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
